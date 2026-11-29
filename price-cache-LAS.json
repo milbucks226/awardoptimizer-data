@@ -530,7 +530,7 @@
         "OGG": 837,
         "KOA": 678,
         "GYE": 672,
-        "LIH": 867,
+        "LIH": 1018,
         "ITO": 1143
       },
       "mid": {
@@ -618,7 +618,7 @@
         "OGG": 788,
         "KOA": 779,
         "GYE": 596,
-        "LIH": 717,
+        "LIH": 773,
         "ITO": 1078
       },
       "far": {
@@ -706,7 +706,7 @@
         "HNL": 856,
         "OGG": 847,
         "KOA": 847,
-        "LIH": 727,
+        "LIH": 1118,
         "ITO": 1096
       }
     }
@@ -1396,11 +1396,11 @@
     "LAS|KOA|far|business": "2026-11-23T07:15:02Z",
     "LAS|GYE|near|business": "2026-11-23T07:15:02Z",
     "LAS|GYE|mid|business": "2026-11-23T07:45:01Z",
-    "LAS|LIH|mid|business": "2026-11-22T18:15:02Z",
-    "LAS|LIH|near|business": "2026-11-22T18:15:02Z",
-    "LAS|LIH|far|business": "2026-11-22T18:15:02Z",
-    "LAS|ITO|near|business": "2026-11-22T18:15:02Z",
+    "LAS|LIH|mid|business": "2026-11-29T18:30:02Z",
+    "LAS|LIH|near|business": "2026-11-29T18:30:02Z",
+    "LAS|LIH|far|business": "2026-11-29T18:30:02Z",
+    "LAS|ITO|near|business": "2026-11-29T18:30:02Z",
     "LAS|ITO|mid|business": "2026-11-22T18:45:02Z",
-    "LAS|ITO|far|business": "2026-11-22T18:15:02Z"
+    "LAS|ITO|far|business": "2026-11-29T18:30:02Z"
   }
 }

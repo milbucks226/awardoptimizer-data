@@ -531,7 +531,7 @@
         "OGG": 1231,
         "KOA": 782,
         "LIH": 828,
-        "ITO": 1115
+        "ITO": 1190
       },
       "mid": {
         "LHR": 2226,
@@ -614,12 +614,12 @@
         "UIO": 644,
         "CUZ": 2231,
         "MVD": 1938,
-        "GYE": 650,
+        "GYE": 783,
         "HNL": 750,
-        "OGG": 664,
-        "KOA": 834,
+        "OGG": 704,
+        "KOA": 791,
         "LIH": 674,
-        "ITO": 1049
+        "ITO": 1003
       },
       "far": {
         "LHR": 2607,
@@ -1384,23 +1384,23 @@
     "SFO|CUZ|far|business": "2026-11-30T06:30:01Z",
     "SFO|MVD|mid|business": "2026-11-30T06:30:01Z",
     "SFO|MVD|far|business": "2026-11-30T06:30:01Z",
-    "SFO|GYE|near|business": "2026-11-23T06:45:02Z",
+    "SFO|GYE|near|business": "2026-11-30T07:00:02Z",
     "SFO|HNL|near|business": "2026-11-30T06:30:01Z",
-    "SFO|GYE|mid|business": "2026-11-23T06:15:02Z",
+    "SFO|GYE|mid|business": "2026-11-30T07:00:02Z",
     "SFO|GYE|far|business": "2026-11-30T06:30:01Z",
     "SFO|HNL|far|business": "2026-11-30T06:30:01Z",
     "SFO|HNL|mid|business": "2026-11-30T06:30:01Z",
     "SFO|OGG|near|business": "2026-11-30T06:30:01Z",
-    "SFO|OGG|mid|business": "2026-11-23T06:15:02Z",
+    "SFO|OGG|mid|business": "2026-11-30T07:00:02Z",
     "SFO|KOA|near|business": "2026-11-23T06:15:02Z",
-    "SFO|OGG|far|business": "2026-11-23T06:45:02Z",
-    "SFO|KOA|mid|business": "2026-11-23T06:45:02Z",
+    "SFO|OGG|far|business": "2026-11-30T07:00:02Z",
+    "SFO|KOA|mid|business": "2026-11-30T07:00:02Z",
     "SFO|KOA|far|business": "2026-11-30T06:30:01Z",
-    "SFO|LIH|near|business": "2026-11-23T06:15:02Z",
-    "SFO|LIH|mid|business": "2026-11-23T06:45:02Z",
-    "SFO|ITO|near|business": "2026-11-23T06:45:02Z",
+    "SFO|LIH|near|business": "2026-11-30T07:00:02Z",
+    "SFO|LIH|mid|business": "2026-11-30T07:00:02Z",
+    "SFO|ITO|near|business": "2026-11-30T07:00:02Z",
     "SFO|LIH|far|business": "2026-11-30T06:30:01Z",
-    "SFO|ITO|mid|business": "2026-11-23T05:45:02Z",
-    "SFO|ITO|far|business": "2026-11-23T06:15:02Z"
+    "SFO|ITO|mid|business": "2026-11-30T07:00:02Z",
+    "SFO|ITO|far|business": "2026-11-30T07:00:02Z"
   }
 }

@@ -617,7 +617,7 @@
         "GYE": 772,
         "HNL": 829,
         "OGG": 763,
-        "KOA": 819,
+        "KOA": 884,
         "LIH": 734,
         "ITO": 949
       },
@@ -1395,7 +1395,7 @@
     "SEA|OGG|mid|business": "2026-11-30T07:15:02Z",
     "SEA|KOA|near|business": "2026-11-30T07:15:02Z",
     "SEA|KOA|far|business": "2026-11-30T07:00:02Z",
-    "SEA|KOA|mid|business": "2026-11-23T07:15:02Z",
+    "SEA|KOA|mid|business": "2026-11-30T07:30:02Z",
     "SEA|LIH|near|business": "2026-11-30T07:00:02Z",
     "SEA|LIH|mid|business": "2026-11-30T07:15:02Z",
     "SEA|LIH|far|business": "2026-11-30T07:00:02Z",

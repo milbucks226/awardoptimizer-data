@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "origin": "IAD",
   "data": {
     "IAD": {
@@ -648,7 +648,7 @@
         "BRU": 2314,
         "OSL": 1910,
         "HEL": 2238,
-        "WAW": 1837,
+        "WAW": 2019,
         "BUD": 2332,
         "OPO": 1998,
         "DBV": 2419,
@@ -1224,7 +1224,7 @@
     "IAD|HEL|mid|business": "2026-11-30T04:00:02Z",
     "IAD|HEL|far|business": "2026-11-30T04:45:02Z",
     "IAD|WAW|mid|business": "2026-11-30T05:15:02Z",
-    "IAD|WAW|far|business": "2026-11-23T03:30:02Z",
+    "IAD|WAW|far|business": "2026-11-30T06:00:02Z",
     "IAD|BUD|near|business": "2026-11-30T04:00:02Z",
     "IAD|BUD|mid|business": "2026-11-30T04:00:02Z",
     "IAD|BUD|far|business": "2026-11-30T04:00:02Z",
@@ -1319,7 +1319,7 @@
     "IAD|SGN|mid|business": "2026-11-30T04:45:02Z",
     "IAD|SGN|far|business": "2026-11-30T05:15:02Z",
     "IAD|PVG|near|business": "2026-11-30T04:45:02Z",
-    "IAD|PVG|mid|business": "2026-11-23T05:30:01Z",
+    "IAD|PVG|mid|business": "2026-11-30T06:00:02Z",
     "IAD|PVG|far|business": "2026-11-30T05:15:02Z",
     "IAD|HAN|near|business": "2026-11-30T04:45:02Z",
     "IAD|HAN|mid|business": "2026-11-30T05:15:02Z",

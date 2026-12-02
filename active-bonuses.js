@@ -4,6 +4,16 @@
 // The 5 consumer pages load this BEFORE award-data.js, which falls back to
 // a static copy if this file fails to load.
 window.__LIVE_BONUSES = {
+  "cap1-copa-30pct-2026-12": {
+    "id": "cap1-copa-30pct-2026-12",
+    "from": "Capital One Miles",
+    "to": "Copa ConnectMiles",
+    "bonus": 0.3,
+    "expires": "2026-12-31",
+    "source": "https://frequentmiler.com/copa-added-as-new-capital-one-transfer-partner-21-5-30-launch-transfer-bonus/",
+    "verified": "2026-12-02",
+    "notes": "30% launch bonus extended through 11:59pm ET Dec 31 2026. Base ratio stays 2:1.5 (1,000 Capital One miles = 750 ConnectMiles); with the bonus, 1,000 Capital One miles = 975 ConnectMiles. Minimum transfer 1,000 miles."
+  },
   "amex-marriott-35pct-2026-10": {
     "id": "amex-marriott-35pct-2026-10",
     "from": "Amex Membership Rewards",

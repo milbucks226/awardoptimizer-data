@@ -13964,7 +13964,7 @@
     "JFK|LHR|near|business": "2026-12-05T19:45:02Z",
     "JFK|LHR|mid|business": "2026-11-29T09:45:02Z",
     "JFK|CDG|near|business": "2026-12-05T19:45:02Z",
-    "JFK|LHR|far|business": "2026-11-28T19:30:02Z",
+    "JFK|LHR|far|business": "2026-12-05T20:00:02Z",
     "JFK|CDG|mid|business": "2026-11-29T10:00:02Z",
     "JFK|CDG|far|business": "2026-12-05T19:45:02Z",
     "JFK|AMS|near|business": "2026-11-29T10:00:02Z",
@@ -18269,7 +18269,7 @@
         "ITO": 1858
       },
       "far": {
-        "LHR": 1683,
+        "LHR": 1730,
         "CDG": 1603,
         "AMS": 1772,
         "FRA": 1715,

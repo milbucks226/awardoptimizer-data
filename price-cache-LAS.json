@@ -619,7 +619,7 @@
         "KOA": 779,
         "GYE": 786,
         "LIH": 773,
-        "ITO": 1078
+        "ITO": 986
       },
       "far": {
         "LHR": 2757,
@@ -1400,7 +1400,7 @@
     "LAS|LIH|near|business": "2026-12-06T23:00:02Z",
     "LAS|LIH|far|business": "2026-12-06T23:00:02Z",
     "LAS|ITO|near|business": "2026-12-06T23:00:02Z",
-    "LAS|ITO|mid|business": "2026-11-29T20:45:02Z",
+    "LAS|ITO|mid|business": "2026-12-06T23:45:02Z",
     "LAS|ITO|far|business": "2026-12-06T23:00:02Z"
   }
 }

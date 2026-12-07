@@ -619,7 +619,7 @@
         "OGG": 1303,
         "KOA": 1227,
         "LIH": 1050,
-        "ITO": 1975
+        "ITO": 1965
       },
       "far": {
         "LHR": 1565,
@@ -1400,7 +1400,7 @@
     "IAD|LIH|mid|business": "2026-12-07T11:15:02Z",
     "IAD|LIH|far|business": "2026-11-30T08:15:01Z",
     "IAD|ITO|near|business": "2026-12-07T11:15:02Z",
-    "IAD|ITO|mid|business": "2026-11-30T07:15:02Z",
-    "IAD|ITO|far|business": "2026-11-30T07:15:02Z"
+    "IAD|ITO|mid|business": "2026-12-07T12:00:03Z",
+    "IAD|ITO|far|business": "2026-12-07T12:00:03Z"
   }
 }

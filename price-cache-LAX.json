@@ -707,7 +707,7 @@
         "HNL": 741,
         "OGG": 724,
         "KOA": 780,
-        "LIH": 951,
+        "LIH": 746,
         "ITO": 1328
       }
     }
@@ -1400,7 +1400,7 @@
     "LAX|KOA|far|business": "2026-12-07T02:45:02Z",
     "LAX|ITO|near|business": "2026-12-06T23:15:02Z",
     "LAX|LIH|mid|business": "2026-12-06T23:15:02Z",
-    "LAX|LIH|far|business": "2026-11-30T02:30:02Z",
+    "LAX|LIH|far|business": "2026-12-07T03:00:02Z",
     "LAX|ITO|mid|business": "2026-12-07T02:45:02Z",
     "LAX|ITO|far|business": "2026-12-06T23:15:02Z"
   }

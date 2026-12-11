@@ -715,7 +715,7 @@
   },
   "route_freshness": {
     "BOS|ABQ|near": "2026-12-11T23:00:02Z",
-    "BOS|ACC|near": "2026-12-10T20:45:02Z",
+    "BOS|ACC|near": "2026-12-11T23:15:02Z",
     "BOS|ABQ|far": "2026-12-10T23:00:02Z",
     "BOS|ABQ|mid": "2026-12-11T22:45:02Z",
     "BOS|ACC|mid": "2026-12-11T22:45:02Z",

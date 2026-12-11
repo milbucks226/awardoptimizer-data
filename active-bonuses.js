@@ -14,16 +14,6 @@ window.__LIVE_BONUSES = {
     "verified": "2026-12-02",
     "notes": "30% launch bonus extended through 11:59pm ET Dec 31 2026. Base ratio stays 2:1.5 (1,000 Capital One miles = 750 ConnectMiles); with the bonus, 1,000 Capital One miles = 975 ConnectMiles. Minimum transfer 1,000 miles."
   },
-  "amex-marriott-35pct-2026-10": {
-    "id": "amex-marriott-35pct-2026-10",
-    "from": "Amex Membership Rewards",
-    "to": "Marriott Bonvoy",
-    "bonus": 0.35,
-    "expires": "2026-12-10",
-    "source": "https://frequentmiler.com/35-transfer-bonus-from-amex-membership-rewards-to-marriott-bonvoy/",
-    "verified": "2026-10-21",
-    "notes": "35% bonus (1:1.35 effective); US Membership Rewards; transfers Oct 20 through Dec 10 2026"
-  },
   "amex-avianca-10pct-2026-11": {
     "id": "amex-avianca-10pct-2026-11",
     "from": "Amex Membership Rewards",

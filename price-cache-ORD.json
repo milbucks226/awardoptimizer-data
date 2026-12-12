@@ -295,7 +295,7 @@
         "EWR": 174,
         "IAD": 150,
         "MCO": 110,
-        "IAH": 140
+        "IAH": 136
       },
       "far": {
         "ABQ": 254,
@@ -1144,7 +1144,7 @@
     "ORD|MCO|mid": "2026-12-11T03:15:02Z",
     "ORD|MCO|far": "2026-12-11T03:15:02Z",
     "ORD|IAH|near": "2026-12-11T03:15:02Z",
-    "ORD|IAH|mid": "2026-12-11T02:15:02Z",
+    "ORD|IAH|mid": "2026-12-12T04:30:02Z",
     "ORD|IAH|far": "2026-12-12T04:15:02Z",
     "ORD|LHR|near|business": "2026-12-06T10:00:02Z",
     "ORD|LHR|far|business": "2026-12-06T10:00:02Z",

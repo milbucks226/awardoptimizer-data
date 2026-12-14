@@ -536,7 +536,7 @@
       "mid": {
         "LHR": 2373,
         "CDG": 2424,
-        "AMS": 2348,
+        "AMS": 2448,
         "FRA": 2956,
         "BCN": 2582,
         "FCO": 2966,
@@ -1151,7 +1151,7 @@
     "IAH|CDG|mid|business": "2026-12-14T14:15:01Z",
     "IAH|CDG|far|business": "2026-12-14T14:15:01Z",
     "IAH|AMS|near|business": "2026-12-14T14:30:02Z",
-    "IAH|AMS|mid|business": "2026-12-07T10:45:02Z",
+    "IAH|AMS|mid|business": "2026-12-14T16:45:02Z",
     "IAH|AMS|far|business": "2026-12-14T14:15:01Z",
     "IAH|FRA|near|business": "2026-12-14T14:15:01Z",
     "IAH|FRA|mid|business": "2026-12-14T14:15:01Z",

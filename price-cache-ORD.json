@@ -517,7 +517,7 @@
         "AKL": 7427,
         "MEL": 6554,
         "BNE": 5363,
-        "BOG": 680,
+        "BOG": 707,
         "MDE": 315,
         "LIM": 903,
         "GRU": 2480,
@@ -709,7 +709,7 @@
         "OGG": 1224,
         "KOA": 973,
         "LIH": 989,
-        "ITO": 1954
+        "ITO": 2040
       }
     }
   },
@@ -1326,7 +1326,7 @@
     "ORD|PVG|far|business": "2026-12-13T19:00:02Z",
     "ORD|HAN|mid|business": "2026-12-13T19:30:02Z",
     "ORD|HAN|far|business": "2026-12-13T19:00:02Z",
-    "ORD|CGK|near|business": "2026-12-07T10:45:02Z",
+    "ORD|CGK|near|business": "2026-12-14T16:15:02Z",
     "ORD|CGK|mid|business": "2026-12-14T16:00:02Z",
     "ORD|FUK|near|business": "2026-12-14T15:15:02Z",
     "ORD|CGK|far|business": "2026-12-14T15:45:02Z",
@@ -1353,7 +1353,7 @@
     "ORD|BNE|near|business": "2026-12-14T15:45:02Z",
     "ORD|BNE|mid|business": "2026-12-14T15:30:01Z",
     "ORD|BNE|far|business": "2026-12-14T16:00:02Z",
-    "ORD|BOG|near|business": "2026-12-07T10:00:02Z",
+    "ORD|BOG|near|business": "2026-12-14T16:15:02Z",
     "ORD|BOG|mid|business": "2026-12-14T15:30:01Z",
     "ORD|BOG|far|business": "2026-12-14T15:45:02Z",
     "ORD|MDE|near|business": "2026-12-14T15:45:02Z",
@@ -1387,7 +1387,7 @@
     "ORD|MVD|far|business": "2026-12-14T16:00:02Z",
     "ORD|MVD|mid|business": "2026-12-14T15:30:01Z",
     "ORD|GYE|near|business": "2026-12-14T15:45:02Z",
-    "ORD|GYE|mid|business": "2026-12-07T10:00:02Z",
+    "ORD|GYE|mid|business": "2026-12-14T16:15:02Z",
     "ORD|HNL|near|business": "2026-12-14T15:30:01Z",
     "ORD|GYE|far|business": "2026-12-14T16:00:02Z",
     "ORD|HNL|mid|business": "2026-12-14T15:30:01Z",
@@ -1403,6 +1403,6 @@
     "ORD|ITO|near|business": "2026-12-14T15:30:01Z",
     "ORD|LIH|far|business": "2026-12-14T15:30:01Z",
     "ORD|ITO|mid|business": "2026-12-14T16:00:02Z",
-    "ORD|ITO|far|business": "2026-12-07T10:00:02Z"
+    "ORD|ITO|far|business": "2026-12-14T16:15:02Z"
   }
 }

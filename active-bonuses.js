@@ -24,16 +24,6 @@ window.__LIVE_BONUSES = {
     "verified": "2026-11-17",
     "notes": "10% bonus (1,000 = 1,100); through Dec 16 2026. Minimum 1,000 points, maximum 750,000."
   },
-  "capitalone-qatar-15pct-2026-11": {
-    "id": "capitalone-qatar-15pct-2026-11",
-    "from": "Capital One Miles",
-    "to": "Qatar Airways Privilege Club",
-    "bonus": 0.15,
-    "expires": "2026-12-14",
-    "source": "https://frequentmiler.com/15-transfer-bonus-to-qatar-privilege-club-from-capital-one-miles/",
-    "verified": "2026-11-17",
-    "notes": "15% bonus to Qatar Avios; ends 11:59pm ET Dec 14 2026."
-  },
   "chase-virginatlantic-40pct-2026-11": {
     "id": "chase-virginatlantic-40pct-2026-11",
     "from": "Chase Ultimate Rewards",

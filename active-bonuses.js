@@ -24,6 +24,16 @@ window.__LIVE_BONUSES = {
     "verified": "2026-11-17",
     "notes": "10% bonus (1,000 = 1,100); through Dec 16 2026. Minimum 1,000 points, maximum 750,000."
   },
+  "amex-hilton-30pct-2026-12": {
+    "id": "amex-hilton-30pct-2026-12",
+    "from": "Amex Membership Rewards",
+    "to": "Hilton Honors",
+    "bonus": 0.3,
+    "expires": "2026-12-31",
+    "source": "https://frequentmiler.com/amex-membership-rewards-hilton-honors-30-percent-transfer-bonus/",
+    "verified": "2026-12-15",
+    "notes": "30% bonus through 11:59pm MST Dec 31 2026 (starts 12:00am MST Dec 14). Base ratio 1,000 Membership Rewards = 2,000 Hilton; with the bonus, 1,000 = 2,600. Minimum transfer 1,000 points. Posted terms call it an exclusive offer, so confirm the boosted ratio shows on the account."
+  },
   "chase-virginatlantic-40pct-2026-11": {
     "id": "chase-virginatlantic-40pct-2026-11",
     "from": "Chase Ultimate Rewards",

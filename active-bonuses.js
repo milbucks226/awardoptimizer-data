@@ -14,16 +14,6 @@ window.__LIVE_BONUSES = {
     "verified": "2026-12-02",
     "notes": "30% launch bonus extended through 11:59pm ET Dec 31 2026. Base ratio stays 2:1.5 (1,000 Capital One miles = 750 ConnectMiles); with the bonus, 1,000 Capital One miles = 975 ConnectMiles. Minimum transfer 1,000 miles."
   },
-  "amex-avianca-10pct-2026-11": {
-    "id": "amex-avianca-10pct-2026-11",
-    "from": "Amex Membership Rewards",
-    "to": "Avianca LifeMiles",
-    "bonus": 0.1,
-    "expires": "2026-12-16",
-    "source": "https://frequentmiler.com/10-transfer-bonus-to-avianca-lifemiles-from-amex-membership-rewards/",
-    "verified": "2026-11-17",
-    "notes": "10% bonus (1,000 = 1,100); through Dec 16 2026. Minimum 1,000 points, maximum 750,000."
-  },
   "amex-hilton-30pct-2026-12": {
     "id": "amex-hilton-30pct-2026-12",
     "from": "Amex Membership Rewards",

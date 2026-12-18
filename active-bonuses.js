@@ -4,6 +4,36 @@
 // The 5 consumer pages load this BEFORE award-data.js, which falls back to
 // a static copy if this file fails to load.
 window.__LIVE_BONUSES = {
+  "rove-turkish-50pct-2026-12": {
+    "id": "rove-turkish-50pct-2026-12",
+    "from": "Rove Miles",
+    "to": "Turkish Airlines Miles&Smiles",
+    "bonus": 0.5,
+    "expires": "2026-12-24",
+    "source": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+    "verified": "2026-12-18",
+    "notes": "Most members 50% through 11:59pm ET Dec 24 2026. Platinum 60%. Diamond 65%. Stored rate is the 50% that applies unless the account is Platinum or Diamond."
+  },
+  "rove-jal-50pct-2026-12": {
+    "id": "rove-jal-50pct-2026-12",
+    "from": "Rove Miles",
+    "to": "Japan Airlines Mileage Bank",
+    "bonus": 0.5,
+    "expires": "2026-12-24",
+    "source": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+    "verified": "2026-12-18",
+    "notes": "Most members 50% through 11:59pm ET Dec 24 2026. Platinum 60%. Diamond 65%. Stored rate is the 50% that applies unless the account is Platinum or Diamond. New JAL accounts cannot book awards for 7 days."
+  },
+  "payrewards-jetblue-40pct-2027-01": {
+    "id": "payrewards-jetblue-40pct-2027-01",
+    "from": "PayRewards Points",
+    "to": "JetBlue TrueBlue",
+    "bonus": 0.4,
+    "expires": "2027-01-15",
+    "source": "https://frequentmiler.com/payrewards-adds-jetblue-as-a-transfer-partner-with-a-40-transfer-bonus/",
+    "verified": "2026-12-18",
+    "notes": "40% through Jan 15 2027. Must pay at least $5,000 in bills through PayRewards first. Bonus capped at 100,000 TrueBlue points."
+  },
   "cap1-copa-30pct-2026-12": {
     "id": "cap1-copa-30pct-2026-12",
     "from": "Capital One Miles",
